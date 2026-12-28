@@ -1,5 +1,5 @@
 //check vote eligibility
-//problem statement:Accept the aeg of a person and determine whether a person is eligible to vote.A person must be atleast 18 years old to vote.A negative age should be considered invalid.
+//problem statement:Accept the age of a person and determine whether a person is eligible to vote.A person must be atleast 18 years old to vote.A negative age should be considered invalid.
 
 #include<stdio.h>
 #include<stdlib.h>
