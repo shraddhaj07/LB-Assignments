@@ -1,5 +1,5 @@
 //Calculate shopping discount
-//Porblem statement:Accept the total purchase amount and calculate the final payable amount after applying the following discount.Negative purchase amount are invalid.
+//Problem statement:Accept the total purchase amount and calculate the final payable amount after applying the following discount.Negative purchase amount are invalid.
 
 #include<stdio.h>
 #include<Stdlib.h>
