@@ -1,6 +1,9 @@
 //Calculate electricity bill
 //Problem statement:Accept the number of electricity units consumed and calculate the total bill using the following slab wise rates.Each slab rate applies only to units within that slab.
-
+// Units consumed      Rates
+// first 100 units     Rs.5 per unit
+//Next 100 units       Rs.7 per unit
+//Above 200 units       Rs.10 per unit 
 
 #include<stdio.h>
 #include<stdlib.h>

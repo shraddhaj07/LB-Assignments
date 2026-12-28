@@ -1,5 +1,14 @@
 //Calculate shopping discount
 //Problem statement:Accept the total purchase amount and calculate the final payable amount after applying the following discount.Negative purchase amount are invalid.
+<<<<<<< HEAD
+=======
+/////////////////////////////////////////
+// Purchase Amount              Discount
+//
+// below Rs.1000                    0%
+// Rs.1000 to below Rs.5000         10%
+// Rs.5000 and above                 20%
+>>>>>>> ac75126 (add)
 
 #include<stdio.h>
 #include<Stdlib.h>
